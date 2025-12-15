@@ -1,0 +1,4 @@
+Science,17.00 - 19.00,3,RM450,Mrs.Lim
+Chinese,14.30 - 16.30,3,RM450,Lee
+English,12.00 - 14.00,4,RM600,Mrs.Lee
+Mathematics,14.00-16.00,3,RM450,Mrs.John

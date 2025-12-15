@@ -1,0 +1,7 @@
+John,12345,RM600.00,2023-08-14,Mathematics English Science,Form 4,e-wallet
+Lee Mei Ling,1234,RM450.00,2023-08-14,English Mathematics Bahasa Melayu,Form 2,e-wallet
+Abu,12345,RM450.00,2023-08-21,Mathematics Bahasa Melayu Chinese,Form 1,cash
+Tan Wei Ming,56789,RM450.00,2023-08-21,English Chinese Bahasa Melayu,Form 1,debit card
+Poh,0123456,RM450.00,2023-08-28,Bahasa Melayu Science Mathematics,Form 1,cash
+John,01256,RM450.00,2023-08-28,Mathematics English Science,Form 1,cash
+Tan,98563.RM600.00,2023-08-27,English Bahasa Melayu Chinese,Form 5,debit card

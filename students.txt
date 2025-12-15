@@ -1,0 +1,7 @@
+stu1,stu123,John,Form 4,January,+60123456789,Mathematics,English,Science
+stu2,stu456,Lee Mei Ling,Form 2,February,+60927212,English,Mathematics,Bahasa Melayu
+stu3,stu789,Abu,Form 1,October,+60193711,Mathematics,Bahasa Melayu,Chinese
+stu4,stu111,Tan Wei Ming,Form 1,June,+6039472341,English,Chinese,Bahasa Melayu
+stu5,stu222,Poh,Form 1,August,+604159476,Bahasa Melayu,Science,Mathematics
+stu6,stu333,John,Form 1,January,+6098765432,Mathematics,English,Chinese
+stu33,stu435,Tan,Form 5,March,+60123457889,English,Bahasa Melayu,Chinese
